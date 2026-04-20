@@ -1,0 +1,14 @@
+
+
+spring:
+  profiles:
+    active: dev
+  banner:
+    charset: utf-8
+    location: banner.txt
+  application:
+    name: @project.artifactId@
+    version: @project.version@
+  main:
+    lazy-initialization: true
+    web-application-type: servlet
